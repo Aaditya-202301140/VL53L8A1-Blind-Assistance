@@ -1,46 +1,30 @@
+# VL53L8A1 Blind Assistance System
+
+## Current Working Milestone
+
+- VL53L8A1 ToF sensor integrated with STM32F401RE
+- Distance measurement working
+- 4x4 zone ranging enabled
+
+### LED Logic
+
+- Distance between 1000 mm and 300 mm → LED Blinks
+- Distance below 300 mm → LED Solid ON
+- Distance above 1000 mm → LED OFF
+
+### Issues Resolved
+
+- VL53L8A1 initialization issue resolved
+- 4x4 zone obstacle detection bug fixed
+- Minimum distance across all zones used for obstacle detection
+
+### Next Steps
+
+- Passive buzzer integration using PWM
+- Distance-based beep frequency
+- Blind stick prototype implementation
+
 ---
-pagetitle: README
-lang: en
----
-
-::: {.row}
-
-::: {.col-sm-12 .col-lg-11}
-::: {.collapse}
-<div>
-
-### <b>53L8A1_SimpleRanging example description</b>
-
-This example application illustrates how to use the X-NUCLEO-53L8A1 expansion board with a STM32 Nucleo board 
-to perform ranging measurements and print the results on a hyper-terminal such as TeraTerm through a serial link.
-For further details, please refer to the user manual for more details.
-
-The example application uses the following default serial settings:
-
-  - Baud Rate: 460800
-  - Data Bits: 8
-  - Parity: None
-  - Stop Bits: 1
-
-
-### <b>Keywords</b>
-
-TOF, I2C, VCOM
-
-### <b>Hardware and Software environment</b>
-
-  - This example runs on STM32 Nucleo boards with X-NUCLEO-53L8A1 STM32 expansion board
-  - Make sure *there is NO* SATEL-VL53L8 plugged on the X-NUCLEO-53L8A1 expansion board.
-  - If you power the Nucleo board via USB 3.0 port, check that you have flashed the last firmware version of
-    the ST-Link v2 on the Nucleo board. In order to flash the latest firmware version of the 
-	ST-Link v2, you can use the STM32 ST Link Utility.
-  - This example has been tested with STMicroelectronics:
-    - [NUCLEO-F401RE board](https://www.st.com/en/product/nucleo-f401re.html)
-
-ADDITIONAL_BOARD : X-NUCLEO-53L8A1 https://www.st.com/en/product/x-nucleo-53l8a1.html
-ADDITIONAL_COMP : VL53L8CX https://www.st.com/en/product/vl53l8cx.html
-
-### <b>How to use it ?</b>
 
 To ensure the program operates correctly, execute the following steps:
 
